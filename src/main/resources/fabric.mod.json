@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "baubot",
+  "version": "0.3.0",
+  "name": "BauBot",
+  "description": "Baut Litematica-Schematics mit Material aus einer Truhe.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.baubot.BauBot"] },
+  "depends": { "minecraft": "26.2", "java": ">=25", "fabric-api": "*", "litematica": "*" }
+}
